@@ -1,0 +1,269 @@
+/* =========================== FORM GLOBAL STYLES =========================== */
+/* ========== MODAL STYLING GLOBAL ========== */
+.form-modal-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  color: #ffffff !important;
+  border-bottom: none !important;
+  border-radius: 15px 15px 0 0 !important;
+  padding: 1.5rem 2rem !important;
+  position: relative !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+}
+
+/* ✅ CỐ ĐỊNH CHIỀU CAO MODAL VÀ CHO PHÉP SCROLL */
+.modal-content {
+  max-height: 90vh !important;
+  display: flex !important;
+  flex-direction: column !important;
+  border-radius: 15px !important;
+}
+
+.form-modal-body {
+  background-color: #ffffff !important;
+  padding: 2rem !important;
+  flex: 1 !important;
+  overflow-y: auto !important;
+  max-height: calc(90vh - 140px) !important; /* Trừ đi header và footer */
+}
+
+/* ✅ CỐ ĐỊNH FOOTER Ở CUỐI */
+.modal-footer {
+  background-color: #ffffff !important;
+  border-top: 1px solid #e9ecef !important;
+  border-radius: 0 0 15px 15px !important;
+  padding: 1rem 2rem !important;
+  margin-top: 0 !important;
+  flex-shrink: 0 !important; /* Không cho phép thu nhỏ */
+  position: sticky !important;
+  bottom: 0 !important;
+  z-index: 10 !important;
+}
+
+.form-modal-header .modal-title {
+  font-weight: 700 !important;
+  color: #ffffff !important;
+  font-size: 1.25rem !important;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  margin: 0 !important;
+  flex: 1 !important;
+}
+
+.form-modal-header .custom-close-btn {
+  color: #ffffff !important;
+  font-size: 1.5rem !important;
+  font-weight: 400 !important;
+  opacity: 0.8;
+  transition: all 0.3s ease;
+  background: none !important;
+  border: none !important;
+  padding: 0.5rem !important;
+  cursor: pointer;
+  position: absolute !important;
+  right: 1.5rem !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  z-index: 10 !important;
+}
+
+.form-modal-header .custom-close-btn:hover {
+  font-weight: 700 !important;
+  opacity: 1;
+}
+
+/* ========== MODAL BODY STYLING ========== */
+.form-modal-body {
+  background-color: #ffffff !important;
+  padding: 2rem !important;
+  flex: 1 !important;
+  overflow-y: auto !important;
+  max-height: calc(90vh - 140px) !important; /* Trừ đi header và footer */
+}
+
+.form-modal-body .form-label {
+  font-weight: 600 !important;
+  color: #333 !important;
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.form-modal-body .form-control {
+  border: 2px solid #e9ecef !important;
+  border-radius: 8px !important;
+  padding: 0.75rem 1rem !important;
+  font-weight: 500 !important;
+  color: #333 !important;
+  transition: all 0.3s ease;
+  background-color: #fafbfc;
+}
+
+.form-modal-body .form-control:focus {
+  border-color: #667eea !important;
+  box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25) !important;
+  background-color: #ffffff !important;
+}
+
+.form-modal-body .form-control::placeholder {
+  color: #888 !important;
+  font-weight: 400;
+}
+
+.form-modal-body .form-text {
+  color: #666 !important;
+  font-weight: 500;
+  font-size: 0.85rem;
+}
+
+.form-modal-body .text-danger {
+  color: #dc3545 !important;
+  font-weight: 600 !important;
+}
+
+.form-modal-body .form-select {
+  border: 2px solid #e9ecef !important;
+  border-radius: 8px !important;
+  padding: 0.75rem 1rem !important;
+  font-weight: 500 !important;
+  color: #333 !important;
+  transition: all 0.3s ease;
+  background-color: #fafbfc;
+}
+
+.form-modal-body .form-select:focus {
+  border-color: #667eea !important;
+  box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25) !important;
+  background-color: #ffffff !important;
+}
+
+/* ========== FORM BUTTONS STYLING ========== */
+.form-btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+  border: none !important;
+  border-radius: 8px !important;
+  padding: 0.75rem 2rem !important;
+  font-weight: 600 !important;
+  font-size: 0.95rem !important;
+  color: #ffffff !important;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.form-btn-primary:hover {
+  background: linear-gradient(135deg, #5a6fd8 0%, #6a4190 100%) !important;
+  color: #ffffff !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(102, 126, 234, 0.4);
+}
+
+.form-btn-secondary {
+  background-color: #6c757d !important;
+  border: none !important;
+  border-radius: 8px !important;
+  padding: 0.75rem 2rem !important;
+  font-weight: 600 !important;
+  font-size: 0.95rem !important;
+  color: #ffffff !important;
+  transition: all 0.3s ease;
+}
+
+.form-btn-secondary:hover {
+  background-color: #5a6268 !important;
+  color: #ffffff !important;
+  transform: translateY(-2px);
+}
+
+/* ✅ SCROLLBAR STYLING CHO MODAL BODY */
+.form-modal-body::-webkit-scrollbar {
+  width: 6px;
+}
+
+.form-modal-body::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 6px;
+}
+
+.form-modal-body::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 6px;
+}
+
+.form-modal-body::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* ========== ALERT STYLING ========== */
+.alert-danger {
+  background-color: #f8d7da !important;
+  border-color: #f5c6cb !important;
+  color: #721c24 !important;
+  border-radius: 8px !important;
+  font-weight: 500;
+}
+
+/* ========== DISABLED FIELDS STYLING ========== */
+.form-control:disabled,
+.form-select:disabled {
+  background-color: #e9ecef !important;
+  color: #495057 !important;
+  border-color: #adb5bd !important;
+  cursor: not-allowed !important;
+  opacity: 0.8 !important;
+  font-style: italic !important;
+  border-style: dashed !important;
+  border-width: 2px !important;
+}
+
+.form-control:disabled::placeholder,
+.form-select:disabled::placeholder {
+  color: #6c757d !important;
+  font-style: italic !important;
+}
+
+.form-control:disabled:hover,
+.form-select:disabled:hover {
+  background-color: #dee2e6 !important;
+  border-color: #6c757d !important;
+}
+
+
+/* ========== RESPONSIVE ADJUSTMENTS ========== */
+@media (max-width: 768px) {
+  .navbar .form-control {
+    margin: 0.5rem 0;
+  }
+  
+  .form-modal-body {
+    padding: 1rem !important;
+    max-height: calc(95vh - 120px) !important;
+  }
+  
+  .modal-footer {
+    padding: 1rem !important;
+  }
+  
+  .modal-dialog {
+    max-width: 95vw !important;
+    margin: 0.5rem auto !important;
+  }
+}
+
+/* ========== ANIMATION CHO SMOOTH SCROLL ========== */
+.form-modal-body {
+  scroll-behavior: smooth;
+}
+
+/* ✅ ĐẢM BẢO FORM KHÔNG BỊ CẮT */
+.form-modal-body .row {
+  margin-bottom: 1rem;
+}
+
+.form-modal-body .row:last-child {
+  margin-bottom: 0;
+}
+
+/* ✅ Đặt kích thước cho modal chi tiết */
+.modal-dialog {
+  max-width: 600px !important; /* Độ rộng giống modal thêm/sửa */
+  margin: 1rem auto !important; /* Căn giữa modal */
+}
