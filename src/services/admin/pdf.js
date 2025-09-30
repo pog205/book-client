@@ -1,23 +1,14 @@
-import axios from "axios"; // SỬA: import trực tiếp từ axios thay vì @/services/axios
-
-const API_URL = "http://localhost:8080/api";
-
-const apiClient = axios.create({
-  baseURL: API_URL,
-});
+import client from '@/utils/axios';
 
 // API tạo và tải xuống hóa đơn PDF
 export const generateInvoicePDF = async (orderId) => {
   try {
     console.log("🧾 Generating invoice PDF for order ID:", orderId);
-    console.log("🔗 Full API URL:", `${API_URL}/pdf/invoice/${orderId}`);
+    console.log("🔗 Full API URL:", `/api/pdf/invoice/${orderId}`);
     
-    // SỬA: Sử dụng apiClient thay vì axios và bỏ /api ở đầu vì đã có trong baseURL
-    const response = await apiClient.get(`/pdf/invoice/${orderId}`, {
-      responseType: 'blob', // QUAN TRỌNG: để nhận file PDF
-      headers: {
-        'Accept': 'application/pdf'
-      }
+    const response = await client.get(`/api/pdf/invoice/${orderId}`, {
+      responseType: 'blob',
+      headers: { 'Accept': 'application/pdf' }
     });
 
     console.log("📄 Response status:", response.status);
@@ -87,7 +78,7 @@ export const downloadInvoiceWithCustomName = async (orderId, customerName = "") 
     console.log("🧾 Downloading invoice with custom name:", { orderId, customerName });
     
     // SỬA: Sử dụng apiClient và đường dẫn đúng
-    const response = await apiClient.get(`/pdf/invoice/${orderId}`, {
+    const response = await client.get(`/api/pdf/invoice/${orderId}`, {
       responseType: 'blob',
       headers: {
         'Accept': 'application/pdf'
@@ -139,7 +130,7 @@ export const previewInvoice = async (orderId) => {
   try {
     console.log("👁️ Previewing invoice:", orderId);
     
-    const response = await apiClient.get(`/pdf/invoice/${orderId}`, {
+    const response = await client.get(`/api/pdf/invoice/${orderId}`, {
       responseType: 'blob',
       headers: {
         'Accept': 'application/pdf'
